@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rarya02/rarya02/main/assets/street-night.svg">
-  <img src="https://raw.githubusercontent.com/rarya02/rarya02/main/assets/street-day.svg" alt="Raghav. Chips, embedded systems and the occasional game." width="100%">
+  <img src="https://raw.githubusercontent.com/rarya02/rarya02/main/assets/street-day.svg" alt="Raghav. Chip design, embedded systems and AI hardware." width="100%">
 </picture>
 
 Hi, I'm Raghav, a fourth-year computer engineering student at the American University of Sharjah.
@@ -87,3 +87,7 @@ Source code: [Gesture Rover](https://github.com/Mustafa-git05/Gesture-Rover), [H
   <img src="https://raw.githubusercontent.com/rarya02/rarya02/main/assets/badges/linux.svg" alt="Linux" height="34">
   <img src="https://raw.githubusercontent.com/rarya02/rarya02/main/assets/badges/latex.svg" alt="LaTeX" height="34">
 </p>
+
+---
+
+Theme inspired by *Lord of the Mysteries*. Big fan, evidently.
