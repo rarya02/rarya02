@@ -7,7 +7,7 @@ Hi, I'm Raghav, a fourth-year computer engineering student at the American Unive
 
 I mostly work on chip design, embedded systems and the software that runs close to both. My research looks at how AI accelerators can keep giving correct results when radiation flips bits inside them. For my senior design project, I'm on a team working to keep a robot's AI on time while it shares one computer with navigation.
 
-I also build things for fun, like a puzzle game about a real flaw in memory chips, a CPU simulator that runs in the browser, and an interactive map of *Lord of the Mysteries*, a novel I like.
+I also build things for fun. Some of them are below.
 
 ### Projects
 
